@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80">
+  <defs>
+    <linearGradient id="mocha">
+      <stop offset="0%" stop-color="#120E0D"/>
+      <stop offset="100%" stop-color="#382A28"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="80" rx="6" fill="url(#mocha)"/>
+  <rect x="22" y="18" width="3" height="44" fill="#C1A094"/>
+  <text x="45" y="51" font-family="Georgia, serif" font-size="30" letter-spacing="3" fill="#E8D8CE">About Me</text>
+</svg>
