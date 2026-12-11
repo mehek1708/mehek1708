@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1900" viewBox="0 0 1200 1900">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="2050" viewBox="0 0 1200 2050" font-family="Georgia, serif">
 
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -12,120 +12,124 @@
     </linearGradient>
   </defs>
 
-  <rect width="1200" height="1900" rx="12" fill="url(#bg)"/>
+  <rect width="1200" height="2050" rx="12" fill="url(#bg)"/>
 
   <!-- ABOUT ME -->
 
-  <g font-family="Georgia, serif" fill="#E8D8CE">
-    <text x="40" y="55" font-size="34">About Me</text>
+  <text x="25" y="65" font-size="38" fill="#E8D8CE">About Me</text>
+
+  <rect x="25" y="95" width="1150" height="220" rx="12" fill="url(#card)" stroke="#60433D"/>
+
+  <g font-size="27" fill="#E8D8CE">
+    <text x="55" y="145">I'm pursuing my M.S. in Information Technology Management at Northwest</text>
+    <text x="55" y="185">University, with a background in technology, business operations, and</text>
+    <text x="55" y="225">software development.</text>
   </g>
 
-  <rect x="40" y="80" width="1120" height="210" rx="10" fill="url(#card)" stroke="#60433D"/>
+  <line x1="55" y1="245" x2="1145" y2="245" stroke="#60433D"/>
 
-  <g font-family="Georgia, sans-serif" font-size="25" fill="#E8D8CE">
-    <text x="70" y="125">I'm pursuing my M.S. in Information Technology Management</text>
-    <text x="70" y="160">at Northwest University, with a background in technology,</text>
-    <text x="70" y="195">business operations, and software development.</text>
-    <text x="70" y="240" font-size="22" fill="#C1A094">Technical Program Management · Solutions Architecture</text>
-    <text x="70" y="270" font-size="22" fill="#C1A094">Product Management · Technical Project Management</text>
-  </g>
+  <text x="55" y="277" font-size="23" fill="#C1A094">Technical Program Management · Solutions Architecture · Product Management</text>
 
   <!-- IMPACT -->
 
-  <text x="40" y="350" font-family="Georgia, serif" font-size="34" fill="#E8D8CE">Selected Work &amp; Impact</text>
+  <text x="25" y="380" font-size="38" fill="#E8D8CE">Selected Work &amp; Impact</text>
 
   <g fill="url(#card)" stroke="#60433D">
-    <rect x="40" y="380" width="545" height="115" rx="10"/>
-    <rect x="615" y="380" width="545" height="115" rx="10"/>
-    <rect x="40" y="515" width="545" height="115" rx="10"/>
-    <rect x="615" y="515" width="545" height="115" rx="10"/>
+    <rect x="25" y="410" width="560" height="135" rx="12"/>
+    <rect x="615" y="410" width="560" height="135" rx="12"/>
+    <rect x="25" y="565" width="560" height="135" rx="12"/>
+    <rect x="615" y="565" width="560" height="135" rx="12"/>
   </g>
 
-  <g font-family="Georgia, serif" font-size="40" fill="#E8D8CE" text-anchor="middle">
-    <text x="312" y="430">78%</text>
-    <text x="887" y="430">6 Weeks</text>
-    <text x="312" y="565">4%</text>
-    <text x="887" y="565">50+</text>
+  <g font-size="46" fill="#E8D8CE" text-anchor="middle">
+    <text x="305" y="470">78%</text>
+    <text x="895" y="470">6 Weeks</text>
+    <text x="305" y="625">4%</text>
+    <text x="895" y="625">50+</text>
   </g>
 
-  <g font-family="Georgia, sans-serif" font-size="20" fill="#C1A094" text-anchor="middle">
-    <text x="312" y="467">Reduction in manual processing time</text>
-    <text x="887" y="467">Platform prototype delivery</text>
-    <text x="312" y="602">Reported increase in donations</text>
-    <text x="887" y="602">Clients reached</text>
+  <g font-size="24" fill="#C1A094" text-anchor="middle">
+    <text x="305" y="512">Reduction in manual processing time</text>
+    <text x="895" y="512">Platform prototype delivery</text>
+    <text x="305" y="667">Reported increase in donations</text>
+    <text x="895" y="667">Clients reached through business development</text>
   </g>
 
   <!-- PROJECTS -->
 
-  <text x="40" y="690" font-family="Georgia, serif" font-size="34" fill="#E8D8CE">Featured Projects</text>
+  <text x="25" y="765" font-size="38" fill="#E8D8CE">Featured Projects</text>
 
   <g fill="url(#card)" stroke="#60433D">
-    <rect x="40" y="720" width="1120" height="130" rx="10"/>
-    <rect x="40" y="865" width="1120" height="130" rx="10"/>
-    <rect x="40" y="1010" width="1120" height="130" rx="10"/>
-    <rect x="40" y="1155" width="1120" height="130" rx="10"/>
+    <rect x="25" y="795" width="1150" height="125" rx="12"/>
+    <rect x="25" y="940" width="1150" height="125" rx="12"/>
+    <rect x="25" y="1085" width="1150" height="125" rx="12"/>
+    <rect x="25" y="1230" width="1150" height="125" rx="12"/>
+    <rect x="25" y="1375" width="1150" height="125" rx="12"/>
   </g>
 
-  <g font-family="Georgia, serif" font-size="29" fill="#E8D8CE">
-    <text x="70" y="760">Accreditation Hub</text>
-    <text x="70" y="905">Capstone Experience Tracker</text>
-    <text x="70" y="1050">Card Carnival</text>
-    <text x="70" y="1195">Diabetes Risk Prediction</text>
+  <g font-size="30" fill="#E8D8CE">
+    <text x="55" y="835">Accreditation Hub</text>
+    <text x="55" y="980">Capstone Experience Tracker</text>
+    <text x="55" y="1125">Card Carnival</text>
+    <text x="55" y="1270">StudyStream</text>
+    <text x="55" y="1415">Diabetes Risk Prediction</text>
   </g>
 
-  <g font-family="Georgia, sans-serif" font-size="23" fill="#E8D8CE">
-    <text x="70" y="795">Institutional accreditation management and reporting platform.</text>
-    <text x="70" y="940">Student experience tracking and automated reminder workflows.</text>
-    <text x="70" y="1085">Interactive fundraising application supporting donor engagement.</text>
-    <text x="70" y="1230">Predictive analytics and machine learning model evaluation.</text>
+  <g font-size="24" fill="#E8D8CE">
+    <text x="55" y="870">Institutional accreditation management and automated reporting platform.</text>
+    <text x="55" y="1015">Student experience tracking, progress monitoring and automated reminders.</text>
+    <text x="55" y="1160">Interactive fundraising application supporting donor engagement.</text>
+    <text x="55" y="1305">AI-powered learning platform for transcripts, summaries and study notes.</text>
+    <text x="55" y="1450">Predictive analytics and comparative machine learning model evaluation.</text>
   </g>
 
-  <g font-family="Georgia, sans-serif" font-size="20" fill="#C1A094">
-    <text x="70" y="828">Solution Architecture · RBAC · Reporting Automation</text>
-    <text x="70" y="973">Product Development · Automation · Technical Delivery</text>
-    <text x="70" y="1118">Product Ownership · Stakeholder Management</text>
-    <text x="70" y="1263">Machine Learning · Analytics · Technical Trade-offs</text>
+  <g font-size="21" fill="#C1A094">
+    <text x="55" y="900">Solution Architecture · RBAC · Reporting Automation</text>
+    <text x="55" y="1045">Product Development · Workflow Automation · Technical Delivery</text>
+    <text x="55" y="1190">Product Ownership · Stakeholder Management</text>
+    <text x="55" y="1335">AI Integration · Product Development · Education Technology</text>
+    <text x="55" y="1480">Machine Learning · Data Analytics · Technical Trade-offs</text>
   </g>
 
-  <!-- SKILLS -->
+  <!-- EXPERTISE -->
 
-  <text x="40" y="1345" font-family="Georgia, serif" font-size="34" fill="#E8D8CE">Areas of Expertise</text>
+  <text x="25" y="1565" font-size="38" fill="#E8D8CE">Areas of Expertise</text>
 
   <g fill="url(#card)" stroke="#60433D">
-    <rect x="40" y="1375" width="545" height="130" rx="10"/>
-    <rect x="615" y="1375" width="545" height="130" rx="10"/>
-    <rect x="40" y="1525" width="545" height="130" rx="10"/>
-    <rect x="615" y="1525" width="545" height="130" rx="10"/>
+    <rect x="25" y="1595" width="560" height="115" rx="12"/>
+    <rect x="615" y="1595" width="560" height="115" rx="12"/>
+    <rect x="25" y="1730" width="560" height="115" rx="12"/>
+    <rect x="615" y="1730" width="560" height="115" rx="12"/>
   </g>
 
-  <g font-family="Georgia, serif" font-size="26" fill="#E8D8CE">
-    <text x="65" y="1415">Product &amp; Program Management</text>
-    <text x="640" y="1415">Solution Design &amp; Engineering</text>
-    <text x="65" y="1565">Business &amp; Analytics</text>
-    <text x="640" y="1565">Technical Toolkit</text>
+  <g font-size="27" fill="#E8D8CE">
+    <text x="50" y="1630">Product &amp; Program Management</text>
+    <text x="640" y="1630">Solution Design &amp; Engineering</text>
+    <text x="50" y="1765">Business &amp; Analytics</text>
+    <text x="640" y="1765">Technical Toolkit</text>
   </g>
 
-  <g font-family="Georgia, sans-serif" font-size="21" fill="#C1A094">
-    <text x="65" y="1450">Requirements · Agile/Scrum</text>
-    <text x="65" y="1480">Stakeholders · Planning · Prioritization</text>
-    <text x="640" y="1450">System Design · APIs · RBAC · Docker</text>
-    <text x="640" y="1480">Automation · Technical Documentation</text>
-    <text x="65" y="1600">Business Strategy · Market Research</text>
-    <text x="65" y="1630">Process Optimization · Data Analysis</text>
-    <text x="640" y="1600">Python · SQL · JavaScript · Git · R</text>
-    <text x="640" y="1630">Power BI · Tableau · SQLite</text>
+  <g font-size="21" fill="#C1A094">
+    <text x="50" y="1662">Requirements · Agile/Scrum · Stakeholders</text>
+    <text x="50" y="1690">Project Planning · Scope · Prioritization</text>
+    <text x="640" y="1662">System Design · APIs · RBAC · Docker</text>
+    <text x="640" y="1690">Automation · Technical Documentation</text>
+    <text x="50" y="1797">Business Strategy · Market Research</text>
+    <text x="50" y="1825">Process Optimization · Data Analysis</text>
+    <text x="640" y="1797">Python · SQL · JavaScript · Git · R</text>
+    <text x="640" y="1825">Power BI · Tableau · SQLite</text>
   </g>
 
   <!-- EDUCATION -->
 
-  <text x="40" y="1715" font-family="Georgia, serif" font-size="34" fill="#E8D8CE">Education &amp; Certifications</text>
+  <text x="25" y="1900" font-size="38" fill="#E8D8CE">Education &amp; Certifications</text>
 
-  <rect x="40" y="1745" width="1120" height="125" rx="10" fill="url(#card)" stroke="#60433D"/>
+  <rect x="25" y="1925" width="1150" height="100" rx="12" fill="url(#card)" stroke="#60433D"/>
 
-  <g font-family="Georgia, sans-serif" font-size="22" fill="#E8D8CE">
-    <text x="65" y="1780">M.S. Information Technology Management — Northwest University</text>
-    <text x="65" y="1815">B.Tech. Information Technology — Silver Oak University</text>
-    <text x="65" y="1850" fill="#C1A094">Google Project Management · Anthropic AI Fluency for Students</text>
+  <g font-size="23" fill="#E8D8CE">
+    <text x="50" y="1955">M.S. Information Technology Management — Northwest University</text>
+    <text x="50" y="1983">B.Tech. Information Technology — Silver Oak University</text>
+    <text x="50" y="2011" fill="#C1A094">Google Project Management · Anthropic AI Fluency for Students</text>
   </g>
 
 </svg>
