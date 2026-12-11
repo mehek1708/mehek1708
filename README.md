@@ -5,116 +5,53 @@
 [![Portfolio](https://img.shields.io/badge/Portfolio-382A28?style=for-the-badge&logo=googlechrome&logoColor=E8D8CE)](https://mehekp.com/)
 [![Contact](https://img.shields.io/badge/Contact-382A28?style=for-the-badge&logo=gmail&logoColor=E8D8CE)](mailto:mehekp1708@outlook.com)
 
+<img src="assets/profile.svg" width="100%" alt="About Me, Professional Impact, Featured Projects, Skills, Education and Certifications"/>
+
+### Explore My Projects
+
+[![Accreditation Hub](https://img.shields.io/badge/Accreditation_Hub-60433D?style=for-the-badge&logo=github&logoColor=E8D8CE)](https://github.com/mehek1708/accreditation-hub)
+
+[![Capstone Tracker](https://img.shields.io/badge/Capstone_Tracker-60433D?style=for-the-badge&logo=github&logoColor=E8D8CE)](https://github.com/mehek1708/capstone-tracker)
+[![Card Carnival](https://img.shields.io/badge/Card_Carnival-60433D?style=for-the-badge&logo=github&logoColor=E8D8CE)](https://github.com/mehek1708/Card-Carnival)
+
+[![StudyStream](https://img.shields.io/badge/StudyStream-60433D?style=for-the-badge&logo=github&logoColor=E8D8CE)](https://github.com/mehek1708/StudyStream)
+[![Diabetes Prediction](https://img.shields.io/badge/Diabetes_Prediction-60433D?style=for-the-badge&logo=github&logoColor=E8D8CE)](https://github.com/mehek1708/Predicting-Diabetes--SVMs-)
+
 </div>
 
-<br/>
+<details>
+<summary>Text version of my professional profile</summary>
 
-<img src="assets/about.svg" width="100%" alt="About Me"/>
+## About Me
 
-I'm pursuing my M.S. in Information Technology Management at Northwest University, with a background in technology, business operations, and software development.
+M.S. Information Technology Management student at Northwest University with a background in software development, business operations and solution design.
 
-I enjoy understanding business problems, translating requirements into technical solutions, and bringing ideas from concept to implementation.
+Career interests: Technical Program Management, Solutions Architecture, Product Management and Technical Project Management.
 
-**Career interests:** Technical Program Management, Solutions Architecture, Product Management & Technical Project Management.
+## Professional Impact
 
-<br/>
+- 78% reduction in manual data processing time.
+- Accreditation platform prototype delivered in six weeks.
+- Contributed to a reported 4% increase in fundraising donations.
+- Supported business development reaching 50+ clients.
 
-<img src="assets/impact.svg" width="100%" alt="Selected Work and Impact"/>
+## Featured Projects
 
-<table width="100%">
-<tr>
-<td align="center" width="25%">
-<h2>78%</h2>
-Reduction in manual data processing
-</td>
-<td align="center" width="25%">
-<h2>6 Weeks</h2>
-Platform prototype delivery
-</td>
-<td align="center" width="25%">
-<h2>4%</h2>
-Reported increase in donations
-</td>
-<td align="center" width="25%">
-<h2>50+</h2>
-Clients reached through business development
-</td>
-</tr>
-</table>
+- Accreditation Hub — Institutional accreditation management.
+- Capstone Experience Tracker — Student experience tracking and automation.
+- Card Carnival — Interactive fundraising application.
+- Diabetes Risk Prediction — Predictive analytics and model evaluation.
+- StudyStream — AI-powered learning platform.
 
-<br/>
+## Skills
 
-<img src="assets/projects.svg" width="100%" alt="Featured Projects"/>
+Requirements gathering, stakeholder management, Agile/Scrum, project planning, system design, API integration, RBAC, Docker, workflow automation, Python, SQL, JavaScript, R, Git, Power BI and Tableau.
 
-### Accreditation Hub
-
-Centralized institutional accreditation management platform designed to streamline evaluation, reporting, and administrative workflows.
-
-`Solution Architecture` `RBAC` `API Design` `Reporting Automation`
-
----
-
-### Capstone Experience Tracker
-
-Student experience tracking platform with automated reminders and progress monitoring.
-
-`Product Development` `Workflow Automation` `Deployment`
-
-[View Live Application](https://capstone-tracker-sigma.vercel.app/sign-in)
-
----
-
-### Card Carnival
-
-Interactive fundraising application developed to improve donor engagement and support organizational objectives.
-
-`Product Ownership` `Stakeholder Management` `Solution Design`
-
----
-
-### Diabetes Risk Prediction
-
-Predictive analytics project evaluating machine learning models, classification performance, and technical trade-offs.
-
-`Machine Learning` `Data Analytics` `Technical Evaluation`
-
-<br/>
-
-<img src="assets/skills.svg" width="100%" alt="Areas of Expertise"/>
-
-**Product & Program Management**
-
-Requirements Gathering · Stakeholder Management · Feature Prioritization · Agile/Scrum · Project Planning · Scope Management
-
-**Solution Design & Engineering**
-
-System Design · API Integration · RBAC · Microsoft Entra ID · Docker · Workflow Automation · Technical Documentation
-
-**Business & Analytics**
-
-Business Strategy · Customer Discovery · Market Research · Process Optimization · Financial Planning · Data Analysis
-
-**Technical Toolkit**
-
-![Python](https://img.shields.io/badge/Python-382A28?style=flat-square&logo=python&logoColor=E8D8CE)
-![SQL](https://img.shields.io/badge/SQL-382A28?style=flat-square&logo=sqlite&logoColor=E8D8CE)
-![JavaScript](https://img.shields.io/badge/JavaScript-382A28?style=flat-square&logo=javascript&logoColor=E8D8CE)
-![Docker](https://img.shields.io/badge/Docker-382A28?style=flat-square&logo=docker&logoColor=E8D8CE)
-![Git](https://img.shields.io/badge/Git-382A28?style=flat-square&logo=git&logoColor=E8D8CE)
-![R](https://img.shields.io/badge/R-382A28?style=flat-square&logo=r&logoColor=E8D8CE)
-![Power BI](https://img.shields.io/badge/Power_BI-382A28?style=flat-square&logoColor=E8D8CE)
-![Tableau](https://img.shields.io/badge/Tableau-382A28?style=flat-square&logoColor=E8D8CE)
-
-<br/>
-
-<img src="assets/education.svg" width="100%" alt="Education and Certifications"/>
-
-**Education**
+## Education and Certifications
 
 - M.S. Information Technology Management — Northwest University
 - B.Tech. Information Technology — Silver Oak University
-
-**Certifications**
-
 - Google Project Management
 - Anthropic AI Fluency for Students
+
+</details>
