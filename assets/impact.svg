@@ -1,1 +1,5 @@
-Selected Work & Impact
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="80" viewBox="0 0 1200 80">
+  <rect width="1200" height="80" rx="6" fill="#211B1A"/>
+  <rect x="22" y="18" width="3" height="44" fill="#C1A094"/>
+  <text x="45" y="51" font-family="Georgia, serif" font-size="30" letter-spacing="3" fill="#E8D8CE">Selected Work &amp; Impact</text>
+</svg>
