@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="450" viewBox="0 0 1200 450">
+  <defs>
+    <linearGradient id="mocha" x1="0%" y1="0%" x2="100%" y2="85%">
+      <stop offset="0%" stop-color="#120E0D"/>
+      <stop offset="45%" stop-color="#211B1A"/>
+      <stop offset="78%" stop-color="#382A28"/>
+      <stop offset="100%" stop-color="#60433D"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="450" rx="12" fill="url(#mocha)"/>
+
+  <path d="M905 0 H1200 V450 H1118 Z"
+        fill="#916B60" opacity=".08"/>
+
+  <g stroke="#C1A094" stroke-width="2" opacity=".18">
+    <path d="M930 0 L1138 450"/>
+    <path d="M990 0 L1198 450"/>
+    <path d="M1050 0 L1200 325"/>
+    <path d="M1110 0 L1200 195"/>
+  </g>
+
+  <rect x="27" y="27" width="1146" height="396"
+        fill="none" stroke="#C1A094"
+        stroke-width="1.8" opacity=".6"/>
+
+  <g text-anchor="middle">
+    <text x="600" y="98" font-family="Arial, sans-serif"
+          font-size="23" letter-spacing="11" fill="#C1A094">
+      TECHNOLOGY &amp; BUSINESS
+    </text>
+
+    <text x="600" y="218" font-family="Georgia, serif"
+          font-size="90" letter-spacing="11" fill="#E8D8CE">
+      MAHEK PATEL
+    </text>
+
+    <text x="600" y="290" font-family="Georgia, serif"
+          font-style="italic" font-size="35" fill="#E8D8CE">
+      Understanding needs. Designing solutions.
+    </text>
+
+    <text x="600" y="368" font-family="Arial, sans-serif"
+          font-size="24" letter-spacing="1.1" fill="#C1A094">
+      SOLUTION DESIGN · PRODUCT THINKING · TECHNICAL DELIVERY
+    </text>
+  </g>
+</svg>
